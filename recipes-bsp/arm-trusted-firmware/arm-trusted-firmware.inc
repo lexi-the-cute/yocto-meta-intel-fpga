@@ -19,10 +19,10 @@ SRC_URI = "${ATF_REPO};protocol=${ATF_PROT};branch=${ATF_BRANCH}"
 
 S = "${WORKDIR}/git"
 
-COMPATIBLE_MACHINE = "(agilex7_dk_si_agf014ea|agilex7_dk_si_agf014eb|agilex7_dk_si_agi027fb|agilex7_dk_si_agi027fa|agilex7_dk_dev_agf027f1es|agilex5|agilex5_mudv_bbr|agilex5_mudv_mod|agilex5_mudv_pcr|agilex5_mudv_cvr|agilex5_mucv|agilex5_devkit|stratix10|n5x)"
+COMPATIBLE_MACHINE = "(agilex7_dk_si_agf014ea|agilex7_dk_si_agf014eb|agilex7_dk_si_agi027fb|agilex7_dk_si_agi027fa|agilex7_dk_dev_agf027f1es|agilex5|agilex5_mudv_bbr|agilex5_modular|agilex5_mudv_pcr|agilex5_mudv_cvr|agilex5_mucv|agilex5_devkit|stratix10|n5x)"
 ATFPLAT:agilex5 = "agilex5"
 ATFPLAT:agilex5_mudv_bbr = "agilex5"
-ATFPLAT:agilex5_mudv_mod = "agilex5"
+ATFPLAT:agilex5_modular = "agilex5"
 ATFPLAT:agilex5_mudv_pcr = "agilex5"
 ATFPLAT:agilex5_mudv_cvr = "agilex5"
 ATFPLAT:agilex5_mucv = "agilex5"
