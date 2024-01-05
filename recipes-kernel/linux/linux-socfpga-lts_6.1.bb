@@ -3,6 +3,6 @@ LINUX_VERSION_SUFFIX = "-lts"
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
-SRCREV = "29b615d0636622d595eba501eb509ff05e98600e"
+SRCREV = "650b1d53ed32033aee123d3d9825b614fc2627c6"
 
 include linux-socfpga.inc
