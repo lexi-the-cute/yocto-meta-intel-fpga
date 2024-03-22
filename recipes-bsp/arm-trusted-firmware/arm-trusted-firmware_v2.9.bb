@@ -3,6 +3,6 @@ require arm-trusted-firmware.inc
 LIC_FILES_CHKSUM = "file://docs/license.rst;md5=b2c740efedc159745b9b31f88ff03dde"
 
 ATF_VERSION = "v2.9.0"
-ATF_BRANCH = "socfpga_${ATF_VERSION}"
+ATF_BRANCH = "socfpga_agilex5-ES_RC"
 
 SRCREV = "95559e6af0488022762ee03ced819efcdab77144"
